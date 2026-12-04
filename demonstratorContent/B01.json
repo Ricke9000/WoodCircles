@@ -223,11 +223,11 @@
     },
     {
       "id": 3,
-      "url": "https://web.connect.trimble.com/projects/8NAkNVoSyEE/viewer/3d/?viewId=DWbST53ygFE&=&origin=app21.connect.trimble.com"
+      "url": "http://127.0.0.1:7501/CDE.html?id=B01"
     },
     {
       "id": 4,
-      "url": "https://web.connect.trimble.com/projects/8NAkNVoSyEE/viewer/3d/?viewId=XKA9z4BsP0U&=&origin=app21.connect.trimble.com"
+      "url": "http://127.0.0.1:7501/CDE.html?id=B01&status=planned"
     }
   ]
 }
