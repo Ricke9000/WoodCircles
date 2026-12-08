@@ -223,11 +223,11 @@
     },
     {
       "id": 3,
-      "url": "https://loadplanner.storaenso.com/#/editor/view/69d77b0201423b564465bb7d?token=12eb4963018142009577083833525416&mode=guest&lang=EN"
+      "url": "http://127.0.0.1:7501/CDE.html?id=B26"
     },
     {
       "id": 4,
-      "url": "https://web.connect.trimble.com/projects/8NAkNVoSyEE/viewer/3d/?modelId=KIIIQSifmGk&=&origin=app21.connect.trimble.com"
+      "url": "http://127.0.0.1:7501/CDE.html?id=B26&status=planned"
     }
   ]
 }
